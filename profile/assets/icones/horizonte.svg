@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" width="960" height="190" role="img" aria-labelledby="titulo">
+<title id="titulo">Ilustração da Horizon Earth: planeta azul, órbitas e horizonte</title>
+<defs><linearGradient id="ceu" x2="100%" y2="100%"><stop stop-color="#0b1d38"/><stop offset="1" stop-color="#10465d"/></linearGradient><radialGradient id="terra" cx="38%" cy="30%" r="70%"><stop stop-color="#337fa7"/><stop offset="1" stop-color="#14446c"/></radialGradient></defs>
+<rect width="960" height="190" rx="22" fill="url(#ceu)"/>
+<g fill="#bdeffc"><circle cx="68" cy="43" r="2"/><circle cx="115" cy="99" r="2"/><circle cx="227" cy="45" r="3"/><circle cx="153" cy="145" r="2"/><circle cx="791" cy="44" r="3"/><circle cx="834" cy="104" r="2"/><circle cx="908" cy="50" r="2"/><circle cx="747" cy="151" r="2"/></g>
+<path d="M0 159c178-75 348-66 500 8s307 28 460-48" fill="none" stroke="#6fc5ce" stroke-opacity=".43" stroke-width="2"/>
+<ellipse cx="480" cy="95" rx="148" ry="56" transform="rotate(-15 480 95)" fill="none" stroke="#93dedb" stroke-opacity=".48" stroke-width="2"/>
+<circle cx="480" cy="95" r="67" fill="url(#terra)" stroke="#aee9e8" stroke-width="2"/>
+<g fill="none" stroke="#b0e2ea" stroke-opacity=".55" stroke-width="1.5"><ellipse cx="480" cy="95" rx="34" ry="67"/><path d="M413 95h134m-124-34h114m-114 68h114"/></g>
+<path d="M473 36l-19 13-6 18 9 18 18 6 1 13-11 14 7 28 13 8 6-31 11-15-5-19 8-14-10-5-7-17zM511 119l13-7 10 8-3 13-17 6-8-8z" fill="#77d8b2"/>
+<path d="M346 137c42 17 142 12 221-17 26-9 51-20 65-33" fill="none" stroke="#a4efe7" stroke-width="3" stroke-linecap="round"/>
+<circle cx="609" cy="104" r="5" fill="#b5f5e3"/>
+</svg>

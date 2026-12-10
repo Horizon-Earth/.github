@@ -1,69 +1,37 @@
-<div align="center">
-
-<img src="https://avatars.githubusercontent.com/u/313118621?v=4" width="110" alt="Logo da Horizon Earth" />
+<img src="assets/icones/horizonte.svg" alt="" width="960">
 
 # Horizon Earth
 
-### Um planeta. Muitas conexões.
+**Um planeta. Muitas conexões.**
 
-Tecnologia para compreender o planeta e acessar informações sobre **clima e desastres naturais**.
+Somos estudantes do IFCE Campus Maranguape. No projeto de Programação Orientada a Objetos (POO), criamos um globo interativo para explorar o clima, uma agenda de contatos e um sistema de login.
 
-![Java](https://img.shields.io/badge/Java-184E77?style=flat-square&logo=openjdk&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-168AAD?style=flat-square)
-![POO](https://img.shields.io/badge/POO-1A759F?style=flat-square)
-![Status](https://img.shields.io/badge/Em_desenvolvimento-52B69A?style=flat-square)
-![Licença](https://img.shields.io/badge/Licença-MIT-76C893?style=flat-square)
+## Explore os projetos
 
-[Conheça o projeto](https://github.com/Horizon-Earth/HorizonSoftware) · [Agenda de contatos](https://github.com/Horizon-Earth/Agenda_Contatos) · [Sistema de login](https://github.com/Horizon-Earth/LoginSystem)
+<img src="assets/icones/globo.svg" width="30" height="30" alt=""> **[HorizonSoftware · Globo 3D](https://github.com/Horizon-Earth/HorizonSoftware)**  
+Gire o planeta, busque uma cidade e veja as condições atuais e a previsão.
 
-</div>
+<img src="assets/icones/contatos.svg" width="30" height="30" alt=""> **[Agenda de Contatos](https://github.com/Horizon-Earth/Agenda_Contatos)**  
+Cadastre, busque, edite e remova contatos. Os dados ficam no MySQL.
 
----
+<img src="assets/icones/acesso.svg" width="30" height="30" alt=""> **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)**  
+Crie uma conta e abra o painel de sessão. A entrada com Google é opcional e precisa de configuração.
 
-## 🌎 Sobre nós
+**Status:** os três módulos podem ser executados separadamente. O menu do login ainda não abre a Agenda nem o Globo na versão publicada.
 
-Somos uma equipe de estudantes de Informática do **IFCE — Campus Maranguape**. Desenvolvemos o Horizon Earth como projeto acadêmico de **Programação Orientada a Objetos**, conectando aprendizado, trabalho em equipe e acesso à informação ambiental.
+## Como começar
 
-**Missão:** apresentar informações sobre o planeta de forma visual e compreensível.
+1. Abra o repositório do módulo que você quer testar e siga a seção **Como executar**.
+2. Para entender a arquitetura, abra a seção de documentação de cada projeto. Ela aponta para o código, os diagramas e os roteiros de apresentação.
+3. Para ver nossas artes, abra a [identidade visual da Horizon Earth](assets/identidade-visual/README.md).
 
-**Visão:** tornar a exploração de dados ambientais mais acessível no ensino, conectando mapas e previsões em uma ferramenta que estudantes possam usar.
+## O que orienta o projeto
 
-**Valores:** clareza na apresentação dos dados, transparência sobre as fontes, colaboração e respeito à privacidade.
+- **Missão:** apresentar informações sobre o planeta de forma visual e compreensível.
+- **Visão:** tornar a exploração de dados ambientais mais acessível no ensino.
+- **Valores:** clareza, transparência sobre as fontes, colaboração e respeito à privacidade.
 
-[Histórico da identidade visual](assets/identidade-visual/README.md).
-
-## 🛰️ O que estamos construindo
-
-Uma aplicação desktop em **JavaFX** com um planeta 3D interativo. A proposta é permitir que o usuário selecione uma região e consulte informações de clima e desastres naturais obtidas por APIs, com uma agenda e um módulo de autenticação desenvolvidos separadamente.
-
-| 🌍 Planeta 3D | 🌦️ Informações ambientais | 🔐 Acesso e contatos |
-| --- | --- | --- |
-| Explorar a Terra com rotação, zoom e texturas. | Consultar clima, previsão e avisos estimados para o local buscado. | Entrar no sistema e organizar contatos. |
-
-**Estágio atual:** o projeto livre tem globo 3D, busca de lugares e consulta ao Open-Meteo. A agenda faz o cadastro, busca, edição e exclusão de contatos em MySQL. O login autentica e abre o painel da sessão; a navegação a partir dele para os outros módulos continua pendente.
-
-## 📂 Explore nossos projetos
-
-| Projeto | O que você encontra |
-| --- | --- |
-| 🌎 **[HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware)** | Globo 3D, busca de lugares e dados meteorológicos. |
-| 📒 **[Agenda de contatos](https://github.com/Horizon-Earth/Agenda_Contatos)** | Cadastro, busca, edição e remoção de contatos em JavaFX. |
-| 🔐 **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)** | Autenticação em JavaFX e painel da sessão. |
-
-## 🛠️ Nossa base
-
-| Tecnologia | Aplicação |
-| --- | --- |
-| **Java e POO** | Modelos, regras de negócio e organização do código. |
-| **JavaFX e JavaFX 3D** | Interfaces gráficas e visualização do planeta. |
-| **FXML e CSS** | Estrutura e estilo das telas que utilizam FXML. |
-| **Git e GitHub** | Versionamento, colaboração e documentação. |
-
-O projeto livre consulta o Open-Meteo. A agenda e o login usam MySQL; o histórico de buscas do globo é local.
-
-## 👥 Quem faz acontecer
-
-Projeto acadêmico de Programação Orientada a Objetos — IFCE, Campus Maranguape, 2026.2.
+## Equipe
 
 | Integrante | Área | GitHub |
 | --- | --- | --- |
@@ -73,24 +41,6 @@ Projeto acadêmico de Programação Orientada a Objetos — IFCE, Campus Marangu
 | MarioStack | Frontend | [ycarus-236](https://github.com/ycarus-236) |
 | MiguelStack | Full Stack e Design | [MiguelStack](https://github.com/MiguelStack) |
 
+## Licença e fontes
 
-## 🚀 Próximos passos
-
-- Conectar o painel do login à agenda e ao globo.
-- Executar e ensaiar o fluxo completo em outro computador.
-- Evoluir o histórico de desastres, ainda em desenvolvimento.
-
-## 📄 Licenciamento
-
-Código e documentação próprios utilizam a **licença MIT**, conforme o arquivo `LICENSE` de cada repositório. Recursos e dados externos preservam suas licenças e atribuições originais.
-
----
-
-<div align="center">
-
-**Horizon Earth** · IFCE — Campus Maranguape  
-Projeto de Programação Orientada a Objetos · 2026.2
-
-</div>
-
----
+Código e documentação próprios seguem a [licença MIT](../LICENSE). Os dados meteorológicos vêm do [Open-Meteo](https://open-meteo.com/en/docs). Os créditos das texturas e dos demais recursos estão no [HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware).
