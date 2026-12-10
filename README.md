@@ -1,40 +1,23 @@
+<img src="profile/assets/icones/orbita.svg" width="48" height="48" alt="">
+
 # Perfil da Horizon Earth
 
-Este repositório mantém a apresentação da organização no GitHub.
+Este repositório controla a página pública da organização e guarda os elementos da identidade visual usados na documentação.
 
-| Arquivo | Finalidade |
-| --- | --- |
-| `profile/README.md` | Apresentação exibida na página da organização |
-| `README.md` | Instruções de manutenção deste repositório |
-| `LICENSE` | Licença MIT da documentação própria |
+[Ver a organização](https://github.com/Horizon-Earth) · [Editar a página pública](profile/README.md) · [Ver o acervo visual](profile/assets/identidade-visual/README.md)
 
-Para exibir o perfil público, o repositório deve se chamar `.github`, ser público e conter `profile/README.md` na branch padrão. Atualize os links e o estado dos projetos conforme o desenvolvimento avançar.
+## Onde encontrar cada coisa
 
-## Equipe
+- [Texto do perfil](profile/README.md): resumo da startup, projetos, integrantes e funções.
+- [Ícones e ilustração](profile/assets/icones/): arquivos SVG reutilizados nos READMEs.
+- [Identidade visual](profile/assets/identidade-visual/README.md): histórico das propostas e imagem final.
 
-Projeto acadêmico de Programação Orientada a Objetos — IFCE, Campus Maranguape, 2026.2.
+## Projetos
 
-| Integrante | Área | GitHub |
-| --- | --- | --- |
-| CaioStack | Full Stack | [CaioStack](https://github.com/CaioStack) |
-| MuriStack | Banco de dados | [MuriStack](https://github.com/MuriStack) |
-| BryanStack | Backend | [Bryan9895](https://github.com/Bryan9895) |
-| MarioStack | Frontend | [ycarus-236](https://github.com/ycarus-236) |
-| MiguelStack | Full Stack e Design | [MiguelStack](https://github.com/MiguelStack) |
+[Globo 3D](https://github.com/Horizon-Earth/HorizonSoftware) · [Agenda de Contatos](https://github.com/Horizon-Earth/Agenda_Contatos) · [Login](https://github.com/Horizon-Earth/LoginSystem)
 
 ## Contribuição
 
-Crie uma branch para a alteração, faça commits claros e abra um pull request. Confira a execução e os testes disponíveis antes de integrar à `main`.
+Crie uma branch, faça um commit com uma descrição clara e abra um pull request. Se mudar um link, confira o destino antes de mesclar. Deixe títulos e textos como texto de verdade; ícones e ilustrações não devem ser a única forma de passar uma informação.
 
-## Licença
-
-Código e documentação próprios da Horizon Earth distribuídos sob a [licença MIT](LICENSE). Materiais externos, imagens, texturas e dados de APIs mantêm suas licenças e atribuições originais.
-
----
-
-## Projetos e identidade visual
-
-- [LoginSystem](https://github.com/Horizon-Earth/LoginSystem): autenticação e painel da sessão.
-- [Agenda de Contatos](https://github.com/Horizon-Earth/Agenda_Contatos): gerenciamento de contatos em MySQL.
-- [HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware): globo 3D e clima.
-- [Histórico da identidade visual](profile/assets/identidade-visual/README.md).
+[Licença MIT](LICENSE).
