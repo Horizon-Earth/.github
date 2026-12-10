@@ -44,8 +44,6 @@ Uma aplicação desktop em **JavaFX** com um planeta 3D interativo. A proposta �
 | 📒 **[Agenda de contatos](https://github.com/Horizon-Earth/Agenda_Contatos)** | Cadastro, busca, edição e remoção de contatos em JavaFX. |
 | 🔐 **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)** | Autenticação em JavaFX e painel da sessão. |
 
-Também mantemos estudos de interface, um protótipo do planeta e uma implementação de login em Swing como materiais de desenvolvimento.
-
 ## 🛠️ Nossa base
 
 | Tecnologia | Aplicação |
@@ -99,30 +97,14 @@ Cada projeto tem seu próprio repositório. Dentro dele, as pastas agrupam códi
 
 | Repositório | Responsabilidade |
 | :--- | :--- |
-| [Design](https://github.com/Horizon-Earth/Design) | 🎨 Identidade visual e estudos de telas |
 | [.github](https://github.com/Horizon-Earth/.github) | 🌎 Perfil da organização |
 | [Agenda_Contatos](https://github.com/Horizon-Earth/Agenda_Contatos) | 📒 Agenda com persistência MySQL |
 | [HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware) | 📋 Visão geral e planejamento |
-| [SistemaLogin](https://github.com/Horizon-Earth/SistemaLogin) | 🔐 Implementação de login em Swing |
-| [Terra3d](https://github.com/Horizon-Earth/Terra3d) | 🌍 Planeta 3D — projeto livre |
 | [LoginSystem](https://github.com/Horizon-Earth/LoginSystem) | 🔐 Login e sessão em JavaFX |
-| [demo-repository](https://github.com/Horizon-Earth/demo-repository) | 🧪 Demonstrações e experimentos |
 
 ### Estrutura de cada repositório
 
 Expanda um projeto para conhecer suas pastas principais. Os READMEs de cada pasta detalham o próximo nível da estrutura.
-
-<details>
-<summary><strong>🎨 Identidade visual e estudos de telas · Design</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [FotoDePerfil/](https://github.com/Horizon-Earth/Design/blob/main/FotoDePerfil/README.md) | Versões da identidade visual e da imagem de perfil da organização. |
-| [Login/](https://github.com/Horizon-Earth/Design/blob/main/Login/README.md) | Propostas visuais e versões de design da tela de login. |
-
-[Ver README completo](https://github.com/Horizon-Earth/Design)
-
-</details>
 
 <details>
 <summary><strong>🌎 Perfil da organização · .github</strong></summary>
@@ -161,36 +143,6 @@ Este repositório concentra a apresentação do projeto no README e a licença n
 </details>
 
 <details>
-<summary><strong>🔐 Implementação de login em Swing · SistemaLogin</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [CF/](https://github.com/Horizon-Earth/SistemaLogin/blob/main/CF/README.md) | Código-fonte da implementação Swing, mantido no caminho atual utilizado pelo projeto. |
-| [DESIGNER/](https://github.com/Horizon-Earth/SistemaLogin/blob/main/DESIGNER/README.md) | Wireframes e propostas visuais da implementação Swing. |
-| [ICONS/](https://github.com/Horizon-Earth/SistemaLogin/blob/main/ICONS/README.md) | Ícones da implementação Swing. |
-| [UML/](https://github.com/Horizon-Earth/SistemaLogin/blob/main/UML/README.md) | Diagramas UML da implementação Swing. |
-
-[Ver README completo](https://github.com/Horizon-Earth/SistemaLogin)
-
-</details>
-
-<details>
-<summary><strong>🌍 Planeta 3D — projeto livre · Terra3d</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [.github/](https://github.com/Horizon-Earth/Terra3d/blob/main/.github/README.md) | Templates de colaboração e configurações do GitHub Actions. |
-| [database/](https://github.com/Horizon-Earth/Terra3d/blob/main/database/README.md) | Modelagem e estrutura do banco de dados; reúne DER, diagrama lógico e scripts SQL. |
-| [docs/](https://github.com/Horizon-Earth/Terra3d/blob/main/docs/README.md) | Documentação produzida pela equipe sobre este projeto. Materiais externos de consulta pertencem a support/. |
-| [resources/](https://github.com/Horizon-Earth/Terra3d/blob/main/resources/README.md) | Recursos consumidos pela aplicação durante sua execução, como imagens, ícones, FXML e CSS. Documentos de consulta pertencem a support/. |
-| [src/](https://github.com/Horizon-Earth/Terra3d/blob/main/src/README.md) | Código-fonte da aplicação, organizado em pacotes e classes. |
-| [support/](https://github.com/Horizon-Earth/Terra3d/blob/main/support/README.md) | Materiais externos e auxiliares usados como apoio ao desenvolvimento. |
-
-[Ver README completo](https://github.com/Horizon-Earth/Terra3d)
-
-</details>
-
-<details>
 <summary><strong>🔐 Login e sessão em JavaFX · LoginSystem</strong></summary>
 
 | Pasta | Conteúdo |
@@ -201,17 +153,6 @@ Este repositório concentra a apresentação do projeto no README e a licença n
 | [support/](https://github.com/Horizon-Earth/LoginSystem/blob/main/support/README.md) | Materiais externos e auxiliares usados como apoio ao desenvolvimento. |
 
 [Ver README completo](https://github.com/Horizon-Earth/LoginSystem)
-
-</details>
-
-<details>
-<summary><strong>🧪 Demonstrações e experimentos · demo-repository</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [.github/](https://github.com/Horizon-Earth/demo-repository/blob/main/.github/README.md) | Templates de colaboração e configurações do GitHub Actions. |
-
-[Ver README completo](https://github.com/Horizon-Earth/demo-repository)
 
 </details>
 
