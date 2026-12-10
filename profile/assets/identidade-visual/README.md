@@ -1,6 +1,6 @@
 # Identidade visual da Horizon Earth
 
-Versões da imagem de perfil da organização, em ordem de evolução. Os originais e seu histórico ficam no [acervo Design](https://github.com/Horizon-Earth/Design/tree/main/FotoDePerfil).
+Versões da imagem de perfil da organização, da primeira proposta à versão final.
 
 - [V.0.1.png](V.0.1.png)
 - [V.1.0.jpeg](V.1.0.jpeg)
@@ -8,3 +8,5 @@ Versões da imagem de perfil da organização, em ordem de evolução. Os origin
 - [V.Final.png](V.Final.png)
 
 [Voltar ao perfil](../../README.md).
+
+As imagens preservam os nomes e o conteúdo do acervo Design. Consulte a [licença MIT](../../../LICENSE).
