@@ -24,23 +24,29 @@ Tecnologia para compreender o planeta e acessar informações sobre **clima e de
 
 Somos uma equipe de estudantes de Informática do **IFCE — Campus Maranguape**. Desenvolvemos o Horizon Earth como projeto acadêmico de **Programação Orientada a Objetos**, conectando aprendizado, trabalho em equipe e acesso à informação ambiental.
 
-Nossa missão é apresentar informações sobre o planeta de forma **visual e compreensível**.
+**Missão:** apresentar informações sobre o planeta de forma visual e compreensível.
+
+**Visão:** tornar a exploração de dados ambientais mais acessível no ensino, conectando mapas e previsões em uma ferramenta que estudantes possam usar.
+
+**Valores:** clareza na apresentação dos dados, transparência sobre as fontes, colaboração e respeito à privacidade.
+
+[Histórico da identidade visual](assets/identidade-visual/README.md).
 
 ## 🛰️ O que estamos construindo
 
-Uma aplicação desktop em **JavaFX** com um planeta 3D interativo. A proposta é permitir que o usuário selecione uma região e consulte informações de clima e desastres naturais obtidas por APIs, com autenticação obrigatória e uma agenda de contatos.
+Uma aplicação desktop em **JavaFX** com um planeta 3D interativo. A proposta é permitir que o usuário selecione uma região e consulte informações de clima e desastres naturais obtidas por APIs, com uma agenda e um módulo de autenticação desenvolvidos separadamente.
 
 | 🌍 Planeta 3D | 🌦️ Informações ambientais | 🔐 Acesso e contatos |
 | --- | --- | --- |
-| Explorar a Terra com rotação, zoom e texturas. | Consultar clima e desastres por região. | Entrar no sistema e organizar contatos. |
+| Explorar a Terra com rotação, zoom e texturas. | Consultar clima, previsão e avisos estimados para o local buscado. | Entrar no sistema e organizar contatos. |
 
-**Estágio atual:** o planeta possui um protótipo de visualização; agenda e login têm implementações próprias. A consulta por região, as APIs e a integração completa dos módulos estão planejadas.
+**Estágio atual:** o projeto livre tem globo 3D, busca de lugares e consulta ao Open-Meteo. A agenda faz o cadastro, busca, edição e exclusão de contatos em MySQL. O login autentica e abre o painel da sessão; a navegação a partir dele para os outros módulos continua pendente.
 
 ## 📂 Explore nossos projetos
 
 | Projeto | O que você encontra |
 | --- | --- |
-| 🌎 **[HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware)** | Visão geral, objetivos e planejamento do software. |
+| 🌎 **[HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware)** | Globo 3D, busca de lugares e dados meteorológicos. |
 | 📒 **[Agenda de contatos](https://github.com/Horizon-Earth/Agenda_Contatos)** | Cadastro, busca, edição e remoção de contatos em JavaFX. |
 | 🔐 **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)** | Autenticação em JavaFX e painel da sessão. |
 
@@ -53,7 +59,7 @@ Uma aplicação desktop em **JavaFX** com um planeta 3D interativo. A proposta �
 | **FXML e CSS** | Estrutura e estilo das telas que utilizam FXML. |
 | **Git e GitHub** | Versionamento, colaboração e documentação. |
 
-Os provedores de APIs e a persistência em banco de dados serão documentados conforme forem definidos e integrados.
+O projeto livre consulta o Open-Meteo. A agenda e o login usam MySQL; o histórico de buscas do globo é local.
 
 ## 👥 Quem faz acontecer
 
@@ -70,10 +76,9 @@ Projeto acadêmico de Programação Orientada a Objetos — IFCE, Campus Marangu
 
 ## 🚀 Próximos passos
 
-- Selecionar regiões do planeta e associá-las a coordenadas.
-- Integrar APIs de clima e desastres naturais.
-- Conectar login, menu principal, agenda e planeta.
-- Desenvolver persistência e ampliar a documentação.
+- Conectar o painel do login à agenda e ao globo.
+- Executar e ensaiar o fluxo completo em outro computador.
+- Evoluir o histórico de desastres, ainda em desenvolvimento.
 
 ## 📄 Licenciamento
 
@@ -89,82 +94,3 @@ Projeto de Programação Orientada a Objetos · 2026.2
 </div>
 
 ---
-
-<!-- estrutura-guia:inicio -->
-## 🏢 Organização dos projetos
-
-Cada projeto tem seu próprio repositório. Dentro dele, as pastas agrupam código, recursos, documentação e materiais de apoio.
-
-| Repositório | Responsabilidade |
-| :--- | :--- |
-| [.github](https://github.com/Horizon-Earth/.github) | 🌎 Perfil da organização |
-| [Agenda_Contatos](https://github.com/Horizon-Earth/Agenda_Contatos) | 📒 Agenda com persistência MySQL |
-| [HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware) | 📋 Visão geral e planejamento |
-| [LoginSystem](https://github.com/Horizon-Earth/LoginSystem) | 🔐 Login e sessão em JavaFX |
-
-### Estrutura de cada repositório
-
-Expanda um projeto para conhecer suas pastas principais. Os READMEs de cada pasta detalham o próximo nível da estrutura.
-
-<details>
-<summary><strong>🌎 Perfil da organização · .github</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [profile/](https://github.com/Horizon-Earth/.github/blob/main/profile/README.md) | README exibido no perfil da organização no GitHub. |
-
-[Ver README completo](https://github.com/Horizon-Earth/.github)
-
-</details>
-
-<details>
-<summary><strong>📒 Agenda com persistência MySQL · Agenda_Contatos</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [.github/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/.github/README.md) | Templates de colaboração e configurações do GitHub Actions. |
-| [database/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/database/README.md) | Modelagem e estrutura do banco de dados; reúne DER, diagrama lógico e scripts SQL. |
-| [docs/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/docs/README.md) | Documentação produzida pela equipe sobre este projeto. Materiais externos de consulta pertencem a support/. |
-| [resources/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/resources/README.md) | Recursos consumidos pela aplicação durante sua execução, como imagens, ícones, FXML e CSS. Documentos de consulta pertencem a support/. |
-| [src/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/src/README.md) | Código-fonte da aplicação, organizado em pacotes e classes. |
-| [support/](https://github.com/Horizon-Earth/Agenda_Contatos/blob/main/support/README.md) | Materiais externos e auxiliares usados como apoio ao desenvolvimento. |
-
-[Ver README completo](https://github.com/Horizon-Earth/Agenda_Contatos)
-
-</details>
-
-<details>
-<summary><strong>📋 Visão geral e planejamento · HorizonSoftware</strong></summary>
-
-Este repositório concentra a apresentação do projeto no README e a licença na raiz.
-
-[Ver README completo](https://github.com/Horizon-Earth/HorizonSoftware)
-
-</details>
-
-<details>
-<summary><strong>🔐 Login e sessão em JavaFX · LoginSystem</strong></summary>
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [docs/](https://github.com/Horizon-Earth/LoginSystem/blob/main/docs/README.md) | Documentação produzida pela equipe sobre este projeto. Materiais externos de consulta pertencem a support/. |
-| [resources/](https://github.com/Horizon-Earth/LoginSystem/blob/main/resources/README.md) | Recursos consumidos pela aplicação durante sua execução, como imagens, ícones, FXML e CSS. Documentos de consulta pertencem a support/. |
-| [src/](https://github.com/Horizon-Earth/LoginSystem/blob/main/src/README.md) | Código-fonte da aplicação, organizado em pacotes e classes. |
-| [support/](https://github.com/Horizon-Earth/LoginSystem/blob/main/support/README.md) | Materiais externos e auxiliares usados como apoio ao desenvolvimento. |
-
-[Ver README completo](https://github.com/Horizon-Earth/LoginSystem)
-
-</details>
-
-### Padrão do guia
-
-| Pasta | Responsabilidade |
-| :--- | :--- |
-| 💻 `src/` | Código-fonte da aplicação, organizado em pacotes e classes. |
-| 🎨 `resources/` | Recursos consumidos pela aplicação durante sua execução, como imagens, ícones, FXML e CSS. Documentos de consulta pertencem a support/. |
-| 🗄️ `database/` | Modelagem e estrutura do banco de dados; reúne DER, diagrama lógico e scripts SQL. |
-| 📚 `docs/` | Documentação produzida pela equipe sobre este projeto. Materiais externos de consulta pertencem a support/. |
-| 🧰 `support/` | Materiais externos e auxiliares usados como apoio ao desenvolvimento. |
-
-A estrutura é adaptada ao conteúdo de cada repositório. As pastas reservadas explicam o material esperado e por que ele ainda não foi adicionado.
-<!-- estrutura-guia:fim -->
