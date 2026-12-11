@@ -1,31 +1,24 @@
-<img src="assets/icones/horizonte.svg" alt="" width="960">
+<p align="center">
+  <img src="assets/icones/horizonte.svg" alt="Horizon Earth" width="960">
+  <br>
+  <strong>Um planeta. Muitas conexões.</strong>
+</p>
 
 # Horizon Earth
 
-**Um planeta. Muitas conexões.**
+Somos uma equipe de estudantes do IFCE Campus Maranguape. Na disciplina de Programação Orientada a Objetos (POO), desenvolvemos aplicações independentes que compõem o portfólio da nossa startup acadêmica.
 
-Somos estudantes do IFCE Campus Maranguape. No projeto de Programação Orientada a Objetos (POO), criamos um globo interativo para explorar o clima, uma agenda de contatos e um sistema de login.
+## Projetos
 
-## Explore os projetos
+| Projeto | Descrição | Repositório |
+| --- | --- | --- |
+| <img src="assets/icones/globo.svg" width="24" alt=""> **HorizonSoftware** | Globo 3D interativo para explorar lugares, consultar condições climáticas e visualizar informações ambientais. | [Abrir projeto](https://github.com/Horizon-Earth/HorizonSoftware) |
+| <img src="assets/icones/contatos.svg" width="24" alt=""> **Agenda de Contatos** | Aplicação desktop para cadastrar, localizar, editar e remover contatos, com armazenamento em MySQL. | [Abrir projeto](https://github.com/Horizon-Earth/Agenda_Contatos) |
+| <img src="assets/icones/acesso.svg" width="24" alt=""> **LoginSystem** | Módulo de autenticação com cadastro, login local e opção de autenticação com Google. | [Abrir projeto](https://github.com/Horizon-Earth/LoginSystem) |
 
-<img src="assets/icones/globo.svg" width="30" height="30" alt=""> **[HorizonSoftware · Globo 3D](https://github.com/Horizon-Earth/HorizonSoftware)**  
-Gire o planeta, busque uma cidade e veja as condições atuais e a previsão.
+Cada repositório possui seu próprio README com tecnologias, instruções de execução e documentação. Consulte esses arquivos antes de executar um dos módulos.
 
-<img src="assets/icones/contatos.svg" width="30" height="30" alt=""> **[Agenda de Contatos](https://github.com/Horizon-Earth/Agenda_Contatos)**  
-Cadastre, busque, edite e remova contatos. Os dados ficam no MySQL.
-
-<img src="assets/icones/acesso.svg" width="30" height="30" alt=""> **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)**  
-Crie uma conta e abra o painel de sessão. A entrada com Google é opcional e precisa de configuração.
-
-**Escolha o que você quer usar:** explore uma cidade no Globo, organize contatos na Agenda ou gerencie seu acesso no Login. Cada módulo tem seu próprio guia de execução.
-
-## Como começar
-
-1. Abra o repositório do módulo que você quer testar e siga a seção **Como executar**.
-2. Para entender a arquitetura, abra a seção de documentação de cada projeto. Ela aponta para o código, os diagramas e os roteiros de apresentação.
-3. Para ver nossas artes, abra a [identidade visual da Horizon Earth](assets/identidade-visual/README.md).
-
-## O que orienta o projeto
+## Identidade da startup
 
 - **Missão:** apresentar informações sobre o planeta de forma visual e compreensível.
 - **Visão:** tornar a exploração de dados ambientais mais acessível no ensino.
@@ -33,14 +26,21 @@ Crie uma conta e abra o painel de sessão. A entrada com Google é opcional e pr
 
 ## Equipe
 
-| Integrante | Área | GitHub |
+| Integrante | Função | GitHub |
 | --- | --- | --- |
-| CaioStack | Full Stack | [CaioStack](https://github.com/CaioStack) |
-| MuriStack | Banco de dados | [MuriStack](https://github.com/MuriStack) |
-| BryanStack | Backend | [Bryan9895](https://github.com/Bryan9895) |
-| MarioStack | Frontend | [ycarus-236](https://github.com/ycarus-236) |
-| MiguelStack | Full Stack e Design | [MiguelStack](https://github.com/MiguelStack) |
+| CaioStack | Full Stack | [@CaioStack](https://github.com/CaioStack) |
+| MuriStack | Banco de dados | [@MuriStack](https://github.com/MuriStack) |
+| BryanStack | Backend | [@Bryan9895](https://github.com/Bryan9895) |
+| MarioStack | Frontend | [@ycarus-236](https://github.com/ycarus-236) |
+| MiguelStack | Full Stack e Design | [@MiguelStack](https://github.com/MiguelStack) |
+
+## Como explorar
+
+1. Escolha um dos projetos na tabela acima.
+2. Abra o README do repositório e siga a seção **Como executar**.
+3. Consulte a pasta `docs/` para diagramas, protótipos, wireframes e materiais de apresentação.
+4. Consulte a pasta `support/` para materiais de apoio utilizados durante o desenvolvimento.
 
 ## Licença e fontes
 
-Código e documentação próprios seguem a [licença MIT](../LICENSE). Os dados meteorológicos vêm do [Open-Meteo](https://open-meteo.com/en/docs). Os créditos das texturas e dos demais recursos estão no [HorizonSoftware](https://github.com/Horizon-Earth/HorizonSoftware).
+Os materiais próprios estão sob a [licença MIT](../LICENSE). O HorizonSoftware utiliza dados meteorológicos do [Open-Meteo](https://open-meteo.com/en/docs). Os créditos de texturas, imagens e outros recursos estão documentados nos respectivos repositórios.
