@@ -17,7 +17,7 @@ Cadastre, busque, edite e remova contatos. Os dados ficam no MySQL.
 <img src="assets/icones/acesso.svg" width="30" height="30" alt=""> **[LoginSystem](https://github.com/Horizon-Earth/LoginSystem)**  
 Crie uma conta e abra o painel de sessão. A entrada com Google é opcional e precisa de configuração.
 
-**Status:** os três módulos podem ser executados separadamente. O menu do login ainda não abre a Agenda nem o Globo na versão publicada.
+**Escolha o que você quer usar:** explore uma cidade no Globo, organize contatos na Agenda ou gerencie seu acesso no Login. Cada módulo tem seu próprio guia de execução.
 
 ## Como começar
 
