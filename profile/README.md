@@ -31,7 +31,7 @@ Cada repositório possui seu próprio README com tecnologias, instruções de ex
 | CaioStack | Full Stack | [@CaioStack](https://github.com/CaioStack) |
 | MuriStack | Banco de dados | [@MuriStack](https://github.com/MuriStack) |
 | BryanStack | Backend | [@Bryan9895](https://github.com/Bryan9895) |
-| MarioStack | Frontend | [@ycarus-236](https://github.com/ycarus-236) |
+| MarioStack | Frontend e Integração| [@gabriel-msv](https://github.com/gabriel-msv) |
 | MiguelStack | Full Stack e Design | [@MiguelStack](https://github.com/MiguelStack) |
 
 ## Como explorar
